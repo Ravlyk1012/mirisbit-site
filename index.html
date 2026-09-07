@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MIRISBIT LLC</title>
+
+<meta
+name="description"
+content="ミリスビット合同会社の公式ウェブサイト"
+
+>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================== -->
+
+  <header class="site-header">
+
+<div class="header-inner">
+
+  <a href="#hero" class="logo">
+    MIRISBIT LLC
+  </a>
+
+  <nav class="main-nav">
+    <a href="#news" data-i18n="nav.news">NEWS</a>
+    <a href="#weekly" data-i18n="nav.weekly">REPORT</a>
+    <a href="#about" data-i18n="nav.about">ABOUT</a>
+    <a href="#services" data-i18n="nav.services">SERVICES</a>
+    <a href="#members" data-i18n="nav.members">MEMBERS</a>
+    <a href="#company" data-i18n="nav.company">COMPANY</a>
+    <a href="#contact" data-i18n="nav.contact">CONTACT</a>
+  </nav>
+
+  <div class="language-switcher">
+    <button class="language-button active" data-lang="ja">JA</button>
+    <button class="language-button" data-lang="ua">UA</button>
+    <button class="language-button" data-lang="en">EN</button>
+  </div>
+
+  <button class="menu-button" aria-label="Menu">
+    <span></span>
+    <span></span>
+  </button>
+
+</div>
+
+  </header>
+
+  <main>
+
+<!-- =========================
+     HERO
+========================== -->
+<section id="hero" class="hero">
+
+  <div class="hero-background"></div>
+
+  <div class="hero-inner">
+
+    <p class="hero-eyebrow" data-i18n="hero.eyebrow">
+      Ukraine × Japan
+    </p>
+
+    <h1 class="hero-title" data-i18n="hero.title">
+      Making Ideas Reality and Inspiring Society Beyond Imagination, Together
+    </h1>
+
+    <p class="hero-description" data-i18n="hero.description">
+      仮：ウクライナと日本をつなぎ、新たな価値をともにつくる。
+    </p>
+
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <span class="scroll-line"></span>
+  </div>
+
+</section>
+
+
+<!-- =========================
+     NEWS
+========================== -->
+<section id="news" class="section news-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="news.title">NEWS</h2>
+    </div>
+
+    <!-- <p class="section-lead" data-i18n="news.lead">
+      お知らせ
+    </p> -->
+
+    <div class="news-list" id="news-list">
+      <!-- JavaScript generates news items -->
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     NEWS MODAL
+========================== -->
+<div class="news-modal" id="news-modal" aria-hidden="true">
+
+  <div class="news-modal-overlay"></div>
+
+  <article class="news-modal-card">
+
+    <button
+      class="news-modal-close"
+      id="news-modal-close"
+      aria-label="Close"
+    >
+      ×
+    </button>
+
+    <time
+      class="news-modal-date"
+      id="news-modal-date">
+    </time>
+
+    <h3
+      class="news-modal-title"
+      id="news-modal-title">
+    </h3>
+
+    <div
+      class="news-modal-description"
+      id="news-modal-description">
+    </div>
+
+  </article>
+
+</div>
+
+
+<!-- =========================
+     WEEKLY BRIEF
+========================== -->
+<section id="weekly" class="section weekly-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="weekly.title">REPORT</h2>
+    </div>
+
+    <p class="section-lead" data-i18n="weekly.lead">
+      ウクライナ・ウィークリーブリーフ
+    </p>
+
+    <div class="weekly-list" id="weekly-list">
+      <!-- JavaScript generates weekly reports -->
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================== -->
+<section id="about" class="section about-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="about.title">ABOUT</h2>
+    </div>
+
+    <div class="about-content">
+
+      <h3 data-i18n="about.heading">
+        Ideasから、現実へ。
+      </h3>
+
+      <p class="lead" data-i18n="about.lead">
+        仮：MIRISBITは、ウクライナと日本の間に新たな可能性をつくる会社です。
+      </p>
+
+      <div class="about-text" id="about-text">
+        <!-- JavaScript generates paragraphs -->
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICES
+========================== -->
+<section id="services" class="section services-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="services.title">SERVICES</h2>
+    </div>
+
+    <p class="section-lead" data-i18n="services.lead">
+      仮：ウクライナと日本をつなぐ、さまざまなサービスを提供します。
+    </p>
+
+    <div class="services-grid" id="services-grid">
+      <!-- JavaScript generates service cards -->
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     MEMBERS
+========================== -->
+<section id="members" class="section members-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="members.title">MEMBERS</h2>
+    </div>
+
+    <div class="members-grid" id="members-grid">
+      <!-- JavaScript generates member cards -->
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     COMPANY
+========================== -->
+<section id="company" class="section company-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="company.title">COMPANY</h2>
+    </div>
+
+    <div class="company-table" id="company-table">
+      <!-- JavaScript generates company information -->
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================== -->
+<section id="contact" class="section contact-section">
+
+  <div class="section-inner">
+
+    <div class="section-heading">
+      <h2 data-i18n="contact.title">CONTACT</h2>
+    </div>
+
+    <div class="contact-content">
+
+      <div class="contact-content">
+
+        <h3 data-i18n="contact.heading">
+            Let's make ideas reality.
+        </h3>
+
+        <p data-i18n="contact.description">
+            ミリスビットへのお問い合わせはこちらから。
+        </p>
+
+        <a
+        href="MICROSOFT_FORMS_URL"
+        class="contact-button"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="contact.formLink"
+        >
+        お問い合わせフォーム →
+        </a>
+
+        </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer class="site-footer">
+
+<div class="footer-inner">
+
+  <div class="footer-brand">
+    <div class="footer-logo">MIRISBIT LLC</div>
+
+    <p data-i18n="footer.description">
+      Ukraine × Japan
+    </p>
+  </div>
+
+  <div class="footer-links">
+    <a href="#" data-i18n="footer.links.privacy">
+      プライバシーポリシー
+    </a>
+  </div>
+
+  <div class="footer-copy" data-i18n="footer.copyright">
+    © 2026 MIRISBIT LLC
+  </div>
+
+</div>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

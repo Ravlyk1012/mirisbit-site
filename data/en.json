@@ -1,0 +1,209 @@
+{
+  "site": {
+    "name": "MIRISBIT LLC",
+    "tagline": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
+    "description": "Official website of MIRISBIT LLC",
+    "copyright": "© 2026 MIRISBIT LLC"
+  },
+
+  "nav": {
+    "news": "NEWS",
+    "weekly": "REPORT",
+    "about": "ABOUT",
+    "services": "SERVICES",
+    "members": "MEMBERS",
+    "company": "COMPANY",
+    "contact": "CONTACT"
+  },
+
+  "language": {
+    "ja": "JA",
+    "ua": "UA",
+    "en": "EN"
+  },
+
+  "hero": {
+    "eyebrow": "Ukraine × Japan",
+    "title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
+    "description": "Connecting Ukraine and Japan to create new opportunities and value, together.",
+    "image": "assets/hero/hero_ja.jpg"
+  },
+
+  "news": {
+    "title": "NEWS",
+    "lead": "News",
+    "items": [
+      {
+        "id": "news01",
+        "date": "2026.08.24",
+        "title": "Ukraine Weekly Brief prototype now available!",
+        "description": "On August 24, Ukraine's Independence Day, we published the prototype of our Ukraine Weekly Brief as a sample of the information service we plan to provide.\nFor the time being, new issues will be published on an irregular basis. Please sign up below to receive notifications about new releases!",
+        "link": {
+          "url": "#",
+          "label": "Sign up for updates →"
+        }
+      }
+    ]
+  },
+
+  "weekly": {
+    "title": "REPORT",
+    "lead": "Subscribe to the Ukraine Weekly Brief, providing a weekly selection and analysis of news from Ukraine, with a particular focus on the economy and business. Subscribers will also be invited to weekly online discussions with experts, including Takashi Hirano, editor of the Japanese-language edition of Ukraine's state news agency Ukrinform. Participants will have the opportunity to ask experts questions directly about the latest developments in Ukraine.",
+    "items": [
+      {
+        "id": "report000_01",
+        "date": "2026.08.24",
+        "title": "Ukraine Weekly Brief Vol. 000-1",
+        "url": "#"
+      }
+    ]
+  },
+
+  "about": {
+    "title": "ABOUT",
+    "heading": "From Ideas to Reality.",
+    "lead": "MIRISBIT creates new possibilities between Ukraine and Japan.",
+    "text": [
+      "There are outstanding technologies, ideas, and people who need them around the world. Yet opportunities for them to meet across borders, regions, languages, and cultures remain limited.",
+      "Working at the intersection of Ukraine and Japan, MIRISBIT connects people, companies, technologies, and knowledge, helping turn their potential into reality.",
+      "We connect more than countries. We connect people with people, ideas with technology, and the present with the future. From these connections, we aim to create new value that could not have emerged from either side alone.",
+      "Because we know both Ukraine and Japan, we can see and create opportunities that others may overlook. We move forward together without being bound by existing frameworks — sometimes going beyond what we thought was possible.",
+      "From Ideas to Reality — and beyond, toward possibilities yet to be discovered. MIRISBIT creates new connections between people and society and works together with our partners to shape the future."
+    ]
+  },
+
+  "services": {
+    "title": "SERVICES",
+    "lead": "We provide a range of services connecting Ukraine and Japan.\nWe would be happy to discuss your needs.",
+    "items": [
+      {
+        "id": "weekly",
+        "number": "01",
+        "title": "Weekly Report",
+        "shortDescription": "Insights on Ukraine's economy, business, politics, and society",
+        "description": "Subscribe to the Ukraine Weekly Brief, a weekly selection and analysis of news from Ukraine, with a particular focus on the economy and business. Subscribers can also join online discussions with experts and ask questions directly about the latest developments in Ukraine.",
+        "icon": "assets/services/service01.svg"
+      },
+      {
+        "id": "consulting",
+        "number": "02",
+        "title": "Business Support",
+        "shortDescription": "Supporting Ukrainian companies in developing business with Japan — COMING SOON...",
+        "description": "We will support Ukrainian companies seeking to enter the Japanese market, collaborate with Japanese companies, or expand existing business relationships. Support will include information gathering, identifying business opportunities, finding potential partners, and coordinating with Japanese companies and organizations.",
+        "icon": "assets/services/service02.svg"
+      },
+      {
+        "id": "matching",
+        "number": "03",
+        "title": "Business Matching",
+        "shortDescription": "Creating business opportunities between Ukrainian and Japanese companies — COMING SOON...",
+        "description": "We will help Ukrainian companies find suitable Japanese business partners based on their technologies, products, needs, and areas of expertise. Depending on the project, support will range from identifying potential partners and facilitating initial communication to creating opportunities for business meetings.",
+        "icon": "assets/services/service03.svg"
+      },
+      {
+        "id": "field",
+        "number": "04",
+        "title": "Field Support",
+        "shortDescription": "Supporting Ukrainian companies visiting and working in Japan — COMING SOON...",
+        "description": "We will support Ukrainian companies and organizations planning visits to Japan for business development, research, or meetings with potential partners. Support will include coordinating visits, arranging meetings with Japanese companies and organizations, and providing information and assistance during their stay in Japan.",
+        "icon": "assets/services/service04.svg"
+      }
+    ]
+  },
+
+  "members": {
+    "title": "MEMBERS",
+    "items": [
+      {
+        "id": "member01",
+        "name": "Yuma Tanaka",
+        "nameEn": "Yuma Tanaka",
+        "role": "CEO",
+        "bio": "A specialist in Slavic linguistics and Ukrainian studies. Has practical experience working at diplomatic missions and other organizations, and is involved in supporting cooperation between Ukrainian and Japanese companies. Author of \"The Complete Guide to Ukrainian Products: From Goodwill to Desire\" (Publib, 2025).",
+        "image": "assets/members/member01.jpg"
+      },
+      {
+        "id": "member02",
+        "name": "Takashi Hirano",
+        "nameEn": "Takashi Hirano",
+        "role": "Advisor",
+        "bio": "Editor of the Japanese-language edition of Ukrinform, Ukraine's state news agency. Author of \"Ukraine Fanbook\" (Publib, 2020) and \"The Russia-Ukraine War Seen from Kyiv: Living Everyday Life with War\" (Seikaisha, 2024).",
+        "image": "assets/members/member02.jpg"
+      },
+      {
+        "id": "member03",
+        "name": "COMING SOON...",
+        "nameEn": "COMING SOON...",
+        "role": "",
+        "bio": "",
+        "image": "assets/members/member03.jpg"
+      },
+      {
+        "id": "member04",
+        "name": "COMING SOON...",
+        "nameEn": "COMING SOON...",
+        "role": "",
+        "bio": "",
+        "image": "assets/members/member04.jpg"
+      }
+    ]
+  },
+
+  "company": {
+    "title": "COMPANY",
+    "items": [
+      {
+        "label": "Company Name",
+        "value": "MIRISBIT LLC"
+      },
+      {
+        "label": "Legal Name",
+        "value": "MIRISBIT LLC"
+      },
+      {
+        "label": "Established",
+        "value": "October 2026"
+      },
+      {
+        "label": "Managing Member",
+        "value": "Yuma Tanaka"
+      },
+      {
+        "label": "Location",
+        "value": "TBD: Tokyo, ○○ Ward"
+      },
+      {
+        "label": "Business",
+        "value": "Business support, research, and consulting between Ukraine and Japan"
+      },
+      {
+        "label": "Email",
+        "value": "[info@mirisbit.com](mailto:info@mirisbit.com)"
+      }
+    ]
+  },
+
+  "contact": {
+  "title": "CONTACT",
+  "heading": "Let's make ideas reality.",
+  "description": "Get in touch with MIRISBIT using the contact form below.",
+  "formLink": "Contact Form →"
+  },
+
+  "footer": {
+    "description": "Ukraine × Japan",
+    "links": {
+      "privacy": "Privacy Policy"
+    },
+    "copyright": "© 2026 MIRISBIT LLC"
+  },
+
+  "ui": {
+    "menu": "Menu",
+    "close": "Close",
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "back": "Back",
+    "loading": "Loading..."
+  }
+}

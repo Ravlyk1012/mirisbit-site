@@ -1,0 +1,321 @@
+{
+"site": {
+"name": "MIRISBIT LLC",
+"tagline": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
+"description": "ミリスビット合同会社の公式ウェブサイト",
+"copyright": "© 2026 MIRISBIT LLC"
+},
+
+"nav": {
+"news": "NEWS",
+"weekly": "REPORT",
+"about": "ABOUT",
+"services": "SERVICES",
+"members": "MEMBERS",
+"company": "COMPANY",
+"contact": "CONTACT"
+},
+
+"language": {
+"ja": "JA",
+"ua": "UA",
+"en": "EN"
+},
+
+"hero": {
+"eyebrow": "Ukraine × Japan",
+"title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
+"description": "ウクライナと日本をつなぎ、新たな価値を共につくる",
+"image":"assets/hero/hero_ja.jpg"
+},
+
+"news": {
+"title": "NEWS",
+"lead": "お知らせ",
+"items": [
+{
+"id": "news01",
+"date": "2026.08.24",
+"title": "ウクライナ・ウィークリーブリーフ（プロトタイプ第1号）を公開しました！",
+"description": "今後ご提供するためのサンプルを兼ね、8月24日のウクライナ独立記念日に合わせ、ウィークリーブリーフのプロトタイプを公開しました。\n しばらくは不定期で公開していきますので、ぜひとも下記のリンクからお知らせ配信をご登録ください！",
+"link": {
+    "url": "#",
+    "label": "お知らせ配信に登録する →"
+}
+},
+{
+"id": "news02",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news03",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news04",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news05",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news06",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news07",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news08",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news09",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news10",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news11",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news12",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news13",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news14",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+},
+{
+"id": "news15",
+"date": "2026.09.xx",
+"title": "test",
+"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+"link": {
+}
+}
+]
+},
+
+"weekly": {
+"title": "REPORT",
+"lead": "経済・ビジネスをはじめとした1週間のウクライナ国内ニュースと分析をお届けする「ウクライナ・ウィークリーブリーフ」を購読いただけます。また、購読者限定で、ウクルインフォルム通信の平野高志編集者をはじめとする専門家とのオンライン座談会を毎週開催（日本時間の午後～夕方）。現地情勢について、専門家に直接質問いただけます。",
+"items": [
+{
+"id": "report000_01",
+"date": "2026.08.24",
+"title": "ウクライナ・ウィークリーブリーフ Vol. 000-1",
+"url": "#"
+}
+]
+},
+
+"about": {
+"title": "ABOUT",
+"heading": "アイデアから、現実へ。",
+"lead": "MIRISBITは、ウクライナと日本の間に、新たな可能性をつくる会社です。",
+"text": [
+  "世界には、優れた技術やアイデア、そしてそれを必要としている人々がいます。しかし、それらが国や地域、言語、文化の違いを越えて出会う機会は、決して多くありません。",
+  "MIRISBITは、ウクライナと日本を起点に、人・企業・技術・知識をつなぎ、それぞれが持つ可能性を現実のものにしていきます。",
+  "私たちがつなぐのは、国と国だけではありません。人と人、アイデアと技術、現在と未来。その出会いから、一方だけでは生まれなかった新しい価値を生み出すことが、私たちの目指すところです。",
+  "ウクライナと日本の双方を知る私たちだからこそ見つけられるもの、つくれるものがあります。既存の枠組みにとらわれず、ときには想像を超えるところまで、ともに進んでいく。",
+  "IdeasをRealityへ。そして、その先にあるまだ見ぬ可能性へ。MIRISBITは、人と社会のあいだに新しいつながりをつくり、未来をともにつくっていきます。"
+]
+},
+
+"services": {
+"title": "SERVICES",
+"lead": "ウクライナと日本をつなぐ、さまざまなサービスを提供します。\nまずはお気軽にお問い合わせください。",
+"items": [
+{
+"id": "weekly",
+"number": "01",
+"title": "Weekly Report",
+"shortDescription": "ウクライナの経済・ビジネス・政治・社会に関する情報提供",
+"description": "経済・ビジネスをはじめとした1週間のウクライナ国内ニュースと分析をお届けする「ウクライナ・ウィークリーブリーフ」を購読いただけます。また、購読者限定で、ウクルインフォルム通信の平野高志編集者をはじめとする専門家とのオンライン座談会を毎週開催（日本時間の午後～夕方）。現地情勢について、専門家に直接質問いただけます。",
+"icon": "assets/services/service01.svg"
+},
+{
+"id": "consulting",
+"number": "02",
+"title": "Business Support",
+"shortDescription": "日本企業のウクライナ関連ビジネスを支援 ― COMING SOON...",
+"description": "ウクライナでのビジネス展開や、現地企業との協業を検討する日本企業を対象に、情報収集、事業機会の探索、現地関係者との調整など、個別のニーズに応じた支援を提供します。",
+"icon": "assets/services/service02.svg"
+},
+{
+"id": "matching",
+"number": "03",
+"title": "Business Matching",
+"shortDescription": "ウクライナ企業と日本企業のビジネス機会を創出 ― COMING SOON...",
+"description": "ウクライナ企業と日本企業のニーズや技術、事業領域を踏まえ、双方にとって有望なビジネスパートナーとの出会いを支援します。企業の探索から初期的なコミュニケーション、商談機会の創出まで、案件に応じてサポートします。",
+"icon": "assets/services/service03.svg"
+},
+{
+"id": "field",
+"number": "04",
+"title": "Field Support",
+"shortDescription": "ウクライナでの現地訪問・調査・出張等をサポート ― COMING SOON...",
+"description": "ウクライナへの出張や現地調査を行う企業・団体を対象に、訪問先の調整、現地企業・関係機関との面談設定、移動や滞在に関する情報提供など、現地での活動をサポートします。",
+"icon": "assets/services/service04.svg"
+}
+]
+},
+
+"members": {
+"title": "MEMBERS",
+"items": [
+{
+"id": "member01",
+"name": "田中 祐真",
+"nameEn": "Yuma Tanaka",
+"role": "CEO／代表社員",
+"bio": "スラヴ語学・ウクライナ研究。在外公館等での実務経験を持ち、日本企業との連携支援等に従事。著書に『ウクライナ製品完全ガイド: 善意から物欲へ』（パブリブ、2025年）がある。",
+"image": "assets/members/member01.jpg"
+},
+{
+"id": "member02",
+"name": "平野 高志",
+"nameEn": "Takashi Hirano",
+"role": "顧問",
+"bio": "ウクライナ国営オンラインメディア「ウクルインフォルム」日本語版編集者。著書に『ウクライナ・ファンブック』（パブリブ、2020年）、『キーウで見たロシア・ウクライナ戦争 戦争のある日常を生きる』（星海社、2024年）がある。",
+"image": "assets/members/member02.jpg"
+},
+{
+"id": "member03",
+"name": "COMING SOON...",
+"nameEn": "COMING SOON...",
+"role": "",
+"bio": "",
+"image": "assets/members/member03.jpg"
+},
+{
+"id": "member04",
+"name": "COMING SOON...",
+"nameEn": "COMING SOON...",
+"role": "",
+"bio": "",
+"image": "assets/members/member04.jpg"
+}
+]
+},
+
+"company": {
+"title": "COMPANY",
+"items": [
+{
+"label": "会社名",
+"value": "ミリスビット合同会社"
+},
+{
+"label": "英文社名",
+"value": "MIRISBIT LLC"
+},
+{
+"label": "設立",
+"value": "2026年10月"
+},
+{
+"label": "代表社員",
+"value": "田中 祐真"
+},
+{
+"label": "所在地",
+"value": "仮：東京都○○区"
+},
+{
+"label": "事業内容",
+"value": "ウクライナ・日本間のビジネス支援、調査、コンサルティング等"
+},
+{
+"label": "Email",
+"value": "[info@mirisbit.com](mailto:info@mirisbit.com)"
+}
+]
+},
+
+"contact": {
+  "title": "CONTACT",
+  "heading": "Let's make ideas reality.",
+  "description": "MIRISBITへのお問い合わせはこちらから。",
+  "formLink": "お問い合わせフォーム →"
+},
+
+"footer": {
+"description": "Ukraine × Japan",
+"links": {
+"privacy": "プライバシーポリシー"
+},
+"copyright": "© 2026 MIRISBIT LLC"
+},
+
+"ui": {
+"menu": "メニュー",
+"close": "閉じる",
+"readMore": "詳しく見る",
+"learnMore": "もっと見る",
+"back": "戻る",
+"loading": "読み込み中..."
+}
+}
