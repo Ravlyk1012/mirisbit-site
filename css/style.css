@@ -68,12 +68,10 @@ textarea {
   gap: 40px;
 }
 
-.logo {
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-
-  white-space: nowrap;
+.logo img {
+  display: block;
+  height: 32px;
+  width: auto;
 }
 
 .main-nav {
