@@ -1034,6 +1034,34 @@ body.modal-open {
     display: none;
   }
 
+  .main-nav.mobile-open {
+    display: flex;
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    flex-direction: column;
+    gap: 0;
+
+    margin-left: 0;
+
+    padding: 20px 6vw;
+
+    background: rgba(247, 247, 245, 0.97);
+    backdrop-filter: blur(10px);
+
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .main-nav.mobile-open a {
+    padding: 12px 0;
+
+    font-size: 0.85rem;
+  }
+
   .menu-button {
     display: flex;
     flex-direction: column;
