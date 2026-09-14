@@ -26,6 +26,7 @@
     "eyebrow": "Ukraine × Japan",
     "title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
     "description": "Поєднуємо Україну та Японію, щоб разом створювати нові можливості та цінності.",
+    "contactButton": "Зв'язатися з нами →",
     "image": "assets/hero/hero_ja.jpg"
   },
 
@@ -49,6 +50,8 @@
   "weekly": {
     "title": "REPORT",
     "lead": "Підписуйтеся на «Український щотижневий огляд» — добірку та аналіз найважливіших новин України за тиждень, з особливим фокусом на економіку та бізнес. Для підписників також щотижня проводитимуться онлайн-зустрічі з експертами, зокрема редактором японськомовної версії державного інформаційного агентства «Укрінформ» Такаші Хірано. Учасники зможуть безпосередньо ставити експертам запитання щодо поточної ситуації в Україні.",
+    "subscribeButton": "Підписатися →",
+    "subscribeUrl": "#",
     "items": [
       {
         "id": "report000_01",
@@ -157,8 +160,8 @@
         "value": "MIRISBIT LLC"
       },
       {
-        "label": "Назва англійською",
-        "value": "MIRISBIT LLC"
+        "label": "Назва японською",
+        "value": "ミリスビット合同会社"
       },
       {
         "label": "Дата заснування",
@@ -170,7 +173,7 @@
       },
       {
         "label": "Місцезнаходження",
-        "value": "Тимчасово: Токіо, район ○○"
+        "value": "3rd Floor, S-Building, 2-1-19 Roppongi, Minato-ku, Tokyo, Japan"
       },
       {
         "label": "Діяльність",
@@ -178,7 +181,8 @@
       },
       {
         "label": "Email",
-        "value": "[info@mirisbit.com](mailto:info@mirisbit.com)"
+        "value": "info@mirisbit.com",
+        "type": "email"
       }
     ]
   },
@@ -187,6 +191,8 @@
   "title": "CONTACT",
   "heading": "Let's make ideas reality.",
   "description": "Зв'яжіться з MIRISBIT через контактну форму.",
+  "subscribeLink": "Підписатися на WEEKLY BRIEF →",
+  "subscribeUrl": "#",
   "formLink": "Контактна форма →"
   },
 

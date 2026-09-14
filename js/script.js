@@ -332,6 +332,14 @@ function renderWeekly() {
     list.appendChild(item);
   });
 
+  const subscribeButton =
+    document.querySelector(".weekly-subscribe-button");
+
+  if (subscribeButton) {
+    subscribeButton.href =
+      getValue(siteData, "weekly.subscribeUrl") || "#";
+  }
+
   renderReportControls();
 }
 
@@ -532,35 +540,47 @@ COMPANY
 
 function renderCompany() {
 
-const container =
-document.querySelector("#company-table");
+  const container =
+    document.querySelector("#company-table");
 
-if (!container || !siteData.company) {
-return;
-}
+  if (!container || !siteData.company) {
+    return;
+  }
 
-container.innerHTML = "";
+  container.innerHTML = "";
 
-siteData.company.items.forEach(item => {
+  siteData.company.items.forEach(item => {
 
-const row =
-  document.createElement("div");
+    const row =
+      document.createElement("div");
 
-row.className = "company-row";
+    row.className = "company-row";
 
-row.innerHTML = `
-  <div class="company-label">
-    ${item.label}
-  </div>
+    let valueHTML;
 
-  <div class="company-value">
-    ${item.value}
-  </div>
-`;
+    if (item.type === "email") {
+      valueHTML = `
+        <a href="mailto:${item.value}">
+          ${item.value}
+        </a>
+      `;
+    } else {
+      valueHTML = item.value;
+    }
 
-container.appendChild(row);
+    row.innerHTML = `
+      <div class="company-label">
+        ${item.label}
+      </div>
 
-});
+      <div class="company-value">
+        ${valueHTML}
+      </div>
+    `;
+
+    container.appendChild(row);
+
+  });
 
 }
 
@@ -688,6 +708,14 @@ renderMembers();
 renderCompany();
 
 updateLanguageButtons();
+
+const contactSubscribeButton =
+  document.querySelector(".contact-subscribe-button");
+
+if (contactSubscribeButton) {
+  contactSubscribeButton.href =
+    getValue(siteData, "contact.subscribeUrl") || "#";
+}
 
 }
 

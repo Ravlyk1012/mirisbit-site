@@ -26,6 +26,7 @@
     "eyebrow": "Ukraine × Japan",
     "title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
     "description": "Connecting Ukraine and Japan to create new opportunities and value, together.",
+    "contactButton": "Contact us →",
     "image": "assets/hero/hero_ja.jpg"
   },
 
@@ -49,6 +50,8 @@
   "weekly": {
     "title": "REPORT",
     "lead": "Subscribe to the Ukraine Weekly Brief, providing a weekly selection and analysis of news from Ukraine, with a particular focus on the economy and business. Subscribers will also be invited to weekly online discussions with experts, including Takashi Hirano, editor of the Japanese-language edition of Ukraine's state news agency Ukrinform. Participants will have the opportunity to ask experts questions directly about the latest developments in Ukraine.",
+    "subscribeButton": "Subscribe →",
+    "subscribeUrl": "#",
     "items": [
       {
         "id": "report000_01",
@@ -157,8 +160,8 @@
         "value": "MIRISBIT LLC"
       },
       {
-        "label": "Legal Name",
-        "value": "MIRISBIT LLC"
+        "label": "Legal Name in Japanese",
+        "value": "ミリスビット合同会社"
       },
       {
         "label": "Established",
@@ -170,7 +173,7 @@
       },
       {
         "label": "Location",
-        "value": "TBD: Tokyo, ○○ Ward"
+        "value": "3rd Floor, S-Building, 2-1-19 Roppongi, Minato-ku, Tokyo, Japan"
       },
       {
         "label": "Business",
@@ -178,7 +181,8 @@
       },
       {
         "label": "Email",
-        "value": "[info@mirisbit.com](mailto:info@mirisbit.com)"
+        "value": "info@mirisbit.com",
+        "type": "email"
       }
     ]
   },
@@ -187,6 +191,8 @@
   "title": "CONTACT",
   "heading": "Let's make ideas reality.",
   "description": "Get in touch with MIRISBIT using the contact form below.",
+  "subscribeLink": "Subscribe to WEEKLY BRIEF →",
+  "subscribeUrl": "#",
   "formLink": "Contact Form →"
   },
 

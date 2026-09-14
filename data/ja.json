@@ -26,6 +26,7 @@
 "eyebrow": "Ukraine × Japan",
 "title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
 "description": "ウクライナと日本をつなぎ、新たな価値を共につくる",
+"contactButton": "お問い合わせ →",
 "image":"assets/hero/hero_ja.jpg"
 },
 
@@ -161,6 +162,8 @@
 "weekly": {
 "title": "REPORT",
 "lead": "経済・ビジネスをはじめとした1週間のウクライナ国内ニュースと分析をお届けする「ウクライナ・ウィークリーブリーフ」を購読いただけます。また、購読者限定で、ウクルインフォルム通信の平野高志編集者をはじめとする専門家とのオンライン座談会を毎週開催（日本時間の午後～夕方）。現地情勢について、専門家に直接質問いただけます。",
+"subscribeButton": "定期購読はこちら →",
+"subscribeUrl": "#",
 "items": [
 {
 "id": "report000_01",
@@ -282,7 +285,7 @@
 },
 {
 "label": "所在地",
-"value": "仮：東京都○○区"
+"value": "東京都港区六本木2丁目1番19号　S-Building　3階"
 },
 {
 "label": "事業内容",
@@ -290,7 +293,8 @@
 },
 {
 "label": "Email",
-"value": "[info@mirisbit.com](mailto:info@mirisbit.com)"
+"value": "info@mirisbit.com",
+"type": "email"
 }
 ]
 },
@@ -299,7 +303,9 @@
   "title": "CONTACT",
   "heading": "Let's make ideas reality.",
   "description": "MIRISBITへのお問い合わせはこちらから。",
-  "formLink": "お問い合わせフォーム →"
+  "formLink": "お問い合わせフォーム →",
+  "subscribeLink": "WEEKLY BRIEF 定期購読はこちら →",
+  "subscribeUrl": "#"
 },
 
 "footer": {

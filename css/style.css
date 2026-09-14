@@ -217,6 +217,29 @@ textarea {
   background: currentColor;
 }
 
+.hero-contact-button {
+  display: inline-block;
+
+  margin-top: 40px;
+
+  padding: 14px 26px;
+
+  border: 1px solid currentColor;
+
+  font-size: 0.9rem;
+
+  letter-spacing: 0.04em;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.hero-contact-button:hover {
+  background: white;
+  color: #111;
+}
+
 
 /* =========================
    COMMON SECTION
@@ -387,6 +410,27 @@ transform 0.3s ease;
 
 .weekly-title:hover .weekly-arrow {
 transform: translateX(6px);
+}
+
+.weekly-subscribe-button {
+  display: inline-block;
+
+  margin-top: 40px;
+
+  padding: 14px 26px;
+
+  border: 1px solid #111;
+
+  font-size: 0.9rem;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.weekly-subscribe-button:hover {
+  background: #111;
+  color: #fff;
 }
 
 /* MOBILE */
@@ -919,6 +963,7 @@ body.modal-open {
 .contact-button {
   display: inline-block;
   margin-top: 35px;
+  margin-right: 15px;
   padding: 16px 28px;
   border: 1px solid currentColor;
   text-decoration: none;
