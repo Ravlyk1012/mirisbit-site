@@ -1,3 +1,31 @@
+/* =========================
+   FONTS
+========================= */
+
+/* Japanese */
+@font-face {
+  font-family: "Source Han Sans JP";
+  src: url("../assets/fonts/SourceHanSansJP-VF.woff2")
+       format("woff2");
+
+  font-style: normal;
+  font-weight: 250 900;
+  font-display: swap;
+
+  /* Japanese character ranges */
+  unicode-range:
+    U+3000-30FF,
+    U+3130-318F,
+    U+31F0-31FF,
+    U+3200-32FF,
+    U+3300-9FFF,
+    U+F900-FAFF,
+    U+FE30-FE4F,
+    U+FF00-FFEF,
+    U+20000-2FA1F,
+    U+30000-3134F;
+}
+
 
 /* =========================
    RESET
@@ -15,15 +43,14 @@ html {
 
 body {
   font-family:
-    -apple-system,
-    BlinkMacSystemFont,
-    "Helvetica Neue",
-    Arial,
+    "IBM Plex Sans",
+    "Source Han Sans JP",
     sans-serif;
 
   color: #111;
   background: #f7f7f5;
   line-height: 1.7;
+  font-weight: 400;
 }
 
 a {
@@ -758,6 +785,213 @@ body.modal-open {
 
   max-width: 700px;
   color: white;
+}
+
+
+/* =========================
+   MVV
+========================= */
+
+.mvv-section {
+  background: #f7f7f5;
+}
+
+/* MVV overall layout */
+
+.mvv-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(0, 0.85fr);
+
+  column-gap: clamp(35px, 6vw, 90px);
+  row-gap: 25px;
+  align-items: start;
+}
+
+/* MISSION / VISION / VALUES */
+
+.mvv-item {
+  min-width: 0;
+  padding: 30px 0 45px;
+  border-top: 1px solid #111;
+}
+
+.mvv-mission,
+.mvv-vision,
+.mvv-values {
+  min-width: 0;
+}
+
+.mvv-values {
+  grid-column: 1 / -1;
+}
+
+/* Section labels */
+
+.mvv-label {
+  margin-bottom: 16px;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+
+  opacity: 0.5;
+}
+
+/* Lead statements */
+
+.mvv-lead {
+  margin-bottom: 25px;
+
+  font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+/* Descriptions */
+
+.mvv-description,
+.mvv-value-description {
+  white-space: pre-line;
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.mvv-description {
+  max-width: 760px;
+  opacity: 0.75;
+}
+
+/* VALUES grid */
+
+.mvv-values-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 1px;
+
+  margin-top: 5px;
+
+  background: #aaa;
+  border: 1px solid #aaa;
+}
+
+.mvv-value-card {
+  min-width: 0;
+  padding: 35px 30px 40px;
+
+  background: #f7f7f5;
+}
+
+.mvv-value-title {
+  margin-bottom: 22px;
+
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.mvv-value-description {
+  font-size: 0.9rem;
+  line-height: 1.9;
+  opacity: 0.75;
+}
+
+/* TAGLINE */
+
+.mvv-tagline {
+  grid-column: 1 / -1;
+
+  margin-top: 25px;
+  padding: 35px 20px 10px;
+
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+
+  font-size: clamp(1rem, 1.8vw, 1.4rem);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+
+  text-align: center;
+}
+
+
+/* =========================
+   MVV RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .mvv-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+    row-gap: 10px;
+  }
+
+  .mvv-values,
+  .mvv-tagline {
+    grid-column: auto;
+  }
+
+  .mvv-item {
+    padding: 28px 0 35px;
+  }
+
+  .mvv-description {
+    max-width: 800px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .mvv-item {
+    padding: 25px 0 35px;
+  }
+
+  .mvv-label {
+    margin-bottom: 22px;
+  }
+
+  .mvv-lead {
+    font-size: 1.4rem;
+    line-height: 1.5;
+  }
+
+  .mvv-description {
+    font-size: 0.9rem;
+    line-height: 1.9;
+  }
+
+  .mvv-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mvv-value-card {
+    padding: 28px 22px 32px;
+  }
+
+  .mvv-value-title {
+    margin-bottom: 16px;
+    font-size: 1.05rem;
+  }
+
+  .mvv-value-description {
+    font-size: 0.88rem;
+  }
+
+  .mvv-tagline {
+    margin-top: 15px;
+    padding: 28px 5px 5px;
+
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
 }
 
 

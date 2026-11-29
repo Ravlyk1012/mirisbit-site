@@ -75,6 +75,51 @@
     ]
   },
 
+  "mvv": {
+  "title": "MISSION, VISION, VALUES",
+  "tagline": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together.",
+  "items": [
+    {
+      "id": "mission",
+      "title": "MISSION",
+      "lead": "Turning cross-border possibilities into business.",
+      "description": "Differences in countries, languages, cultures, and access to information mean that people who should meet have yet to find each other.\nTechnologies remain undiscovered. Ideas remain unrealized.\nWe uncover these possibilities, connect people, get involved on the ground, and turn potential into tangible business.\nConnecting people is only the beginning.\nWe turn cross-border possibilities into business reality.\nThat is what MIRISBIT does."
+    },
+    {
+      "id": "vision",
+      "title": "VISION",
+      "lead": "To become the business infrastructure connecting Japan and Ukraine.",
+      "description": "\"If you want to do business in Ukraine, start with MIRISBIT.\""
+    },
+    {
+      "id": "values",
+      "title": "VALUES",
+      "subitems": [
+        {
+          "id": "value01",
+          "title": "01 | Lead with integrity.",
+          "description": "Trust is where every good business relationship begins.\nWe are honest about what we can and cannot do. We never pretend to know what we don't.\nWhen working across different countries, languages, and business cultures, we take the time to clarify, listen, and respect each other's perspectives.\nWe choose lasting trust over short-term gains."
+        },
+        {
+          "id": "value02",
+          "title": "02 | Take action.",
+          "description": "Turn Ideas into Reality.\nIf we don't know, we ask. If we can meet, we meet. If we can go, we go to the field. If we can test an idea, we start small.\nRather than wait for a perfect plan and risk missing an opportunity, we take the first step and learn as we go.\nMIRISBIT is not here merely to comment on possibilities. We are here to make them happen."
+        },
+        {
+          "id": "value03",
+          "title": "03 | Start with people.",
+          "description": "Before business, there are people.\nNot country to country, but person to person. Not just company to company, but the people behind them.\nWe seek to understand what others want to achieve and build relationships that bring out the best in everyone.\nWe value every encounter, never take connections for granted, and nurture relationships over time."
+        },
+        {
+          "id": "value04",
+          "title": "04 | Make every step count.",
+          "description": "Turn today's steps into tomorrow's assets.\nHolding a meeting, sending an email, or making a business trip is not an achievement in itself.\nWhat matters is what comes from it: a new relationship, accumulated knowledge, a contract, or the foundation for a new business.\nWe turn every action into meaningful results and lasting assets that create opportunities for what comes next."
+        }
+      ]
+    }
+  ]
+},
+
   "services": {
     "title": "SERVICES",
     "lead": "We provide a range of services connecting Ukraine and Japan.\nWe would be happy to discuss your needs.",

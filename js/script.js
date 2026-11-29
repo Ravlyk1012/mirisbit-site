@@ -442,6 +442,102 @@ container.appendChild(paragraph);
 }
 
 /* =========================
+MVV
+========================= */
+
+function renderMVV() {
+
+  const container = document.querySelector("#mvv-grid");
+
+  if (!container || !siteData?.mvv?.items) {
+    return;
+  }
+
+  container.innerHTML = "";
+
+  const items = siteData.mvv.items;
+
+  items.forEach(item => {
+
+    const section = document.createElement("article");
+    section.className = `mvv-item mvv-${item.id}`;
+
+    // MISSION / VISION
+    if (item.id === "mission" || item.id === "vision") {
+
+      const heading = document.createElement("h3");
+      heading.className = "mvv-label";
+      heading.textContent = item.title;
+
+      const lead = document.createElement("p");
+      lead.className = "mvv-lead";
+      lead.textContent = item.lead;
+
+      const description = document.createElement("p");
+      description.className = "mvv-description";
+      description.textContent = item.description;
+
+      section.appendChild(heading);
+      section.appendChild(lead);
+      section.appendChild(description);
+
+    }
+
+    // VALUES
+    else if (item.id === "values") {
+
+      const heading = document.createElement("h3");
+      heading.className = "mvv-label";
+      heading.textContent = item.title;
+
+      const valuesGrid = document.createElement("div");
+      valuesGrid.className = "mvv-values-grid";
+
+      item.subitems.forEach(value => {
+
+        const card = document.createElement("article");
+        card.className = "mvv-value-card";
+
+        const title = document.createElement("h4");
+        title.className = "mvv-value-title";
+        title.textContent = value.title;
+
+        const description = document.createElement("p");
+        description.className = "mvv-value-description";
+        description.textContent = value.description;
+
+        card.appendChild(title);
+        card.appendChild(description);
+
+        valuesGrid.appendChild(card);
+
+      });
+
+      section.appendChild(heading);
+      section.appendChild(valuesGrid);
+
+    }
+
+    container.appendChild(section);
+
+  });
+
+  // TAGLINE
+  const taglineText = siteData.mvv.tagline;
+
+  if (taglineText) {
+
+    const tagline = document.createElement("p");
+    tagline.className = "mvv-tagline";
+    tagline.textContent = taglineText;
+
+    container.appendChild(tagline);
+
+  }
+
+}
+
+/* =========================
 SERVICES
 ========================= */
 
@@ -700,6 +796,8 @@ renderNews();
 renderWeekly();
 
 renderAbout();
+
+renderMVV();
 
 renderServices();
 
