@@ -43,125 +43,13 @@
     "url": "#",
     "label": "お知らせ配信に登録する →"
 }
-},
-{
-"id": "news02",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news03",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news04",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news05",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news06",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news07",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news08",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news09",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news10",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news11",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news12",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news13",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news14",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
-},
-{
-"id": "news15",
-"date": "2026.09.xx",
-"title": "test",
-"description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
-"link": {
-}
 }
 ]
 },
 
 "weekly": {
 "title": "REPORT",
-"lead": "経済・ビジネスをはじめとした1週間のウクライナ国内ニュースと分析をお届けする「ウクライナ・ウィークリーブリーフ」を購読いただけます。また、購読者限定で、ウクルインフォルム通信の平野高志編集者をはじめとする専門家とのオンライン座談会を毎週開催（日本時間の午後～夕方）。現地情勢について、専門家に直接質問いただけます。",
+"lead": "経済・ビジネスをはじめとした1週間のウクライナ国内ニュースと分析をお届けする「ウクライナ・ウィークリーブリーフ」を購読いただけます。また、購読者限定で、ウクルインフォルム通信の平野高志編集者をはじめとする専門家とのオンライン座談会を開催。現地情勢について、専門家に直接質問いただけます。",
 "subscribeButton": "定期購読はこちら →",
 "subscribeUrl": "#",
 "items": [
@@ -323,7 +211,7 @@
 },
 {
 "label": "設立",
-"value": "2026年10月"
+"value": "2026年12月"
 },
 {
 "label": "代表社員",
@@ -339,7 +227,7 @@
 },
 {
 "label": "Email",
-"value": "info@mirisbit.com",
+"value": "info[at]mirisbit.com",
 "type": "email"
 }
 ]

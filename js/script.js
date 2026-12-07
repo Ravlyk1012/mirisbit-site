@@ -153,7 +153,7 @@ function renderNewsControls() {
   if (newsDisplayCount < 10 && newsDisplayCount < items.length) {
     const moreButton = document.createElement("button");
     moreButton.className = "news-more";
-    moreButton.textContent = "もっと表示";
+    moreButton.textContent = getValue(siteData, "ui.learnMore");
 
     moreButton.addEventListener("click", () => {
       newsDisplayCount = Math.min(10, items.length);
@@ -364,7 +364,7 @@ function renderReportControls() {
   if (reportDisplayCount < 10 && reportDisplayCount < items.length) {
     const moreButton = document.createElement("button");
     moreButton.className = "weekly-more";
-    moreButton.textContent = "もっと表示";
+    moreButton.textContent = getValue(siteData, "ui.learnMore");
 
     moreButton.addEventListener("click", () => {
       reportDisplayCount = Math.min(10, items.length);
