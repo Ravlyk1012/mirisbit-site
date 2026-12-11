@@ -23,11 +23,11 @@
   },
 
   "hero": {
-    "eyebrow": "Ukraine × Japan",
+    "eyebrow": "Japan × Ukraine",
     "title": "Making Ideas Reality and Inspiring Society Beyond Imagination, Together",
-    "description": "Connecting Ukraine and Japan to create new opportunities and value, together.",
+    "description": "Connecting Japan and Ukraine to create new opportunities and value, together.",
     "contactButton": "Contact us →",
-    "image": "assets/hero/hero_ja.jpg"
+    "image": "assets/hero/hero.jpg"
   },
 
   "news": {
@@ -57,7 +57,7 @@
         "id": "report000_01",
         "date": "2026.08.24",
         "title": "Ukraine Weekly Brief Vol. 000-1",
-        "url": "#"
+        "url": "https://ravlyk1012.github.io/mirisbit-site/reports/UkraineWeeklyBrief_vol_001.pdf"
       }
     ]
   },
@@ -65,12 +65,12 @@
   "about": {
     "title": "ABOUT",
     "heading": "From Ideas to Reality.",
-    "lead": "MIRISBIT creates new possibilities between Ukraine and Japan.",
+    "lead": "MIRISBIT creates new possibilities between Japan and Ukraine.",
     "text": [
       "There are outstanding technologies, ideas, and people who need them around the world. Yet opportunities for them to meet across borders, regions, languages, and cultures remain limited.",
-      "Working at the intersection of Ukraine and Japan, MIRISBIT connects people, companies, technologies, and knowledge, helping turn their potential into reality.",
+      "Working at the intersection of Japan and Ukraine, MIRISBIT connects people, companies, technologies, and knowledge, helping turn their potential into reality.",
       "We connect more than countries. We connect people with people, ideas with technology, and the present with the future. From these connections, we aim to create new value that could not have emerged from either side alone.",
-      "Because we know both Ukraine and Japan, we can see and create opportunities that others may overlook. We move forward together without being bound by existing frameworks — sometimes going beyond what we thought was possible.",
+      "Because we know both Japan and Ukraine, we can see and create opportunities that others may overlook. We move forward together without being bound by existing frameworks — sometimes going beyond what we thought was possible.",
       "From Ideas to Reality — and beyond, toward possibilities yet to be discovered. MIRISBIT creates new connections between people and society and works together with our partners to shape the future."
     ]
   },
@@ -122,7 +122,7 @@
 
   "services": {
     "title": "SERVICES",
-    "lead": "We provide a range of services connecting Ukraine and Japan.\nWe would be happy to discuss your needs.",
+    "lead": "We provide a range of services connecting Japan and Ukraine.\nWe would be happy to discuss your needs.",
     "items": [
       {
         "id": "weekly",
@@ -144,7 +144,7 @@
         "id": "matching",
         "number": "03",
         "title": "Business Matching",
-        "shortDescription": "Creating business opportunities between Ukrainian and Japanese companies — COMING SOON...",
+        "shortDescription": "Creating business opportunities between Japanese and Ukrainian companies — COMING SOON...",
         "description": "We will help Ukrainian companies find suitable Japanese business partners based on their technologies, products, needs, and areas of expertise. Depending on the project, support will range from identifying potential partners and facilitating initial communication to creating opportunities for business meetings.",
         "icon": "assets/services/service03.svg"
       },
@@ -222,7 +222,7 @@
       },
       {
         "label": "Business",
-        "value": "Business support, research, and consulting between Ukraine and Japan"
+        "value": "Business support, research, and consulting between Japan and Ukraine"
       },
       {
         "label": "Email",
@@ -242,7 +242,7 @@
   },
 
   "footer": {
-    "description": "Ukraine × Japan",
+    "description": "Japan × Ukraine",
     "links": {
       "privacy": "Privacy Policy"
     },
